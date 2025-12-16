@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>EcoGrow</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="app">
+
+
+<!-- Screen 1: Fake Scanner -->
+<section class="screen active" id="screen-scan">
+<h1>📦 EcoGrow Scanner</h1>
+<div class="scanner-box">
+<div class="scan-line"></div>
+</div>
+<p id="scan-text">Align barcode inside the box</p>
+<button onclick="fakeScan()">Start Scan</button>
+</section>
+
+
+<!-- Screen 2: Tree -->
+<section class="screen" id="screen-tree">
+<h2>Your Eco Impact</h2>
+<div class="tree-container">
+<div id="tree">
+<div class="trunk"></div>
+<div class="leaves"></div>
+</div>
+</div>
+<p id="eco-score"></p>
+</section>
+
+
+<!-- Screen 3: Quiz Prompt -->
+<section class="screen" id="screen-quiz-prompt">
+<h2>Want a fun eco quiz?</h2>
+<div class="btn-group">
+<button onclick="startQuiz()">Yes 🌍</button>
+<button onclick="showOutro()">No 🌱</button>
+</div>
+</section>
+
+
+<!-- Screen 4: Quiz -->
+<section class="screen" id="screen-quiz">
+<h2 id="quiz-question"></h2>
+<div id="quiz-options"></div>
+<p id="timer"></p>
+</section>
+
+
+<!-- Screen 5: Quiz Result -->
+<section class="screen" id="screen-result">
+<h2 id="result-text"></h2>
+<div class="btn-group">
+<button onclick="restartScan()">Scan Another Product</button>
+<button onclick="showOutro()">Exit</button>
+</div>
+</section>
+
+
+<!-- Screen 6: Outro -->
+<section class="screen" id="screen-outro">
+<h2>Thank You 💚</h2>
+<p>Every small choice grows a greener future.</p>
+</section>
+
+
+</div>
+
+
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
